@@ -15,7 +15,7 @@
   <table border="0" cellpadding="0" cellspacing="0" width="100%">
     <tr>
       <td width="49%" align="center" valign="top">
-        <a href="https://lawsofux.com/aesthetic-usability-effect/" target="_blank">
+        <a href="https://lawsofux.com/jakobs-law/" target="_blank">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/selenyel/selenyel/output/daily-law-dark.svg?v=11">
             <img alt="UX Law of the Day" src="https://raw.githubusercontent.com/selenyel/selenyel/output/daily-law-light.svg?v=11" width="100%">
@@ -44,7 +44,7 @@
 
 ---
 
-## 1-Day Contribution Streak &bull; Custom Snake
+## Contribution Streak &bull; Custom Snake
 
 <!-- Generated automatically by .github/workflows/stemellioglu.yml -->
 <div align="center">
